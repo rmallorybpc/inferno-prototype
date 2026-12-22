@@ -32,6 +32,7 @@ public class Segment : MonoBehaviour
 
     private Crowd crowd;
     private bool resolved;
+    private static bool lastPairHarmful;
 
     public void Configure(int index)
     {
