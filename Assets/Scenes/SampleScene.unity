@@ -541,7 +541,7 @@ MonoBehaviour:
   - 150
   - 300
   - 450
-  bossHealths: 70170000606d000060ea0000
+  bossHealths: 70170000606d0000905f0100
   runSpeed: 8
   guardianPrefab: {fileID: 653394580442532364, guid: 69d49891ddd3a374f9cbeaa6c1554ac9, type: 3}
   guardianTime: 600
