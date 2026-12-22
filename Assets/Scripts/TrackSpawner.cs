@@ -19,7 +19,7 @@ public class TrackSpawner : MonoBehaviour
     [Header("Guardian")]
     [SerializeField] private GameObject guardianPrefab;
     [SerializeField] private float guardianTime = 600f;
-    [SerializeField] private int guardianHealth = 500000;
+    [SerializeField] private int guardianHealth = 250000;
 
     private readonly Queue<Segment> active = new Queue<Segment>();
     private Transform player;
